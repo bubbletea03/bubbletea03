@@ -26,5 +26,6 @@
 ![ChatGPT](https://img.shields.io/badge/ChatGPT-10A37F?style=flat-square)
 ![Codex](https://img.shields.io/badge/Codex-303030?style=flat-square)
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white)
+![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white)
 
 [![Solved.ac 프로필](http://mazassumnida.wtf/api/mini/generate_badge?boj=miswwer)](https://solved.ac/miswwer)
